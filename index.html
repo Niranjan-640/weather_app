@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weather App - Unified Mentor</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="title">Weather App</h1>
+
+      <form id="searchForm" class="search-form" aria-label="Search weather by city">
+        <input id="cityInput" type="text" placeholder="Enter city name (e.g. London)" aria-label="City name" required>
+        <button id="searchBtn" type="submit">Submit</button>
+      </form>
+
+      <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+
+      <section id="weatherResult" class="weather-card hidden">
+        <div class="left">
+          <img id="weatherIcon" alt="weather icon" src="" />
+        </div>
+        <div class="right">
+          <h2 id="cityName">—</h2>
+          <p id="description">—</p>
+          <p id="temperature">—</p>
+          <p id="details">—</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Created for <strong>Unified Mentor</strong></p>
+        <p><a href="mailto:info@yourname.com">info@yourname.com</a> • <a href="https://yourmail.com" target="_blank" rel="noopener">yourmail.com</a></p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
